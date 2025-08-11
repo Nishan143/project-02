@@ -1,0 +1,284 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+img{
+    vertical-align: middle;
+}
+li,ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.clr{
+    clear: both;
+}
+.wrapper_full{
+    width: 100%;
+}
+.wrapper{
+    width: 1100px;
+    margin: 0 auto;
+}
+body{
+    font-family: "Open Sans", sans-serif;
+}
+/*header_part start*/
+.header_part{
+    padding: 45px 0px;
+    background-color: #43bb7b;
+}
+.logo{
+    width: 200px;
+    float: left;
+}
+.logo img{
+
+}
+.menu{
+    width: 400px;
+    float: left;
+}
+.menu ul{
+    float: right;
+}
+.menu ul li{
+    float: left;
+    padding: 0 20px;
+    padding-top: 10px;
+}
+
+.menu ul li a{
+    font-size: 16px;
+    font-weight: 400;
+    color: #ffffff;
+    text-transform: capitalize;
+}
+.icon{
+   width: 500px;
+    float: right;
+}
+.icon ul{
+    float: right;
+}
+.icon ul li{
+    float: left;
+    padding:10px 10px;
+}
+.icon ul li a i{
+    font-size: 22px;
+    color: #fff;
+}
+.bennar_part{
+    background-image: url(../images/bennar.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    padding: 175px 0;
+}
+.bennar_item{
+    width: 580px;
+    text-align: left;
+    margin-left: 80px;
+}
+
+.bennar_item h1{
+    font-size: 34px;
+    font-weight: 700;
+    color: #525252;
+    text-transform: uppercase;
+    font-family: "Open Sans  ", sans-serif;
+}
+.bennar_item p{
+    font-size: 16px;
+    font-weight: 400;
+    color: #6e6c6c;
+    text-transform: capitalize;
+    font-family: "Open Sans  ", sans-serif;
+    padding-top:30px;
+    padding-bottom: 25px;
+}
+.bennar_item a{
+    display: inline-block;
+    padding: 20px 40px;
+    border: 3px solid #6e6c6c;
+    font-size: 16px;
+    font-weight: 500;
+    color: #6e6c6c;
+    text-transform: uppercase;
+    font-family: "Open Sans  ", sans-serif;
+    margin-right: 20px;
+    
+}
+.bennar_item a i{
+    padding-right:20px;
+}
+/*header_part end*/
+/*logos_part start*/
+.logos_part{
+    padding: 28px 0;
+    background-color: #f3f3f3;
+}
+.logo_img{
+    width: 25%;
+    text-align: center;
+    float: left;
+}
+/*logos_part end*/
+/*mobile_part start*/
+.mobile_part{
+    padding:100px 0;
+    background-color: #faf9f9;
+}
+.mobile{
+    width:550px;
+    float:left;
+    text-align: center;
+}
+.mobile_con{
+    width: 550px;
+    float: left;
+}
+.mobile_con h3{
+    margin-left: 30px;
+    font-size: 34px;
+    font-weight: 700;
+    color: #525151;
+    text-transform: uppercase;
+}
+.mobile_con p{
+    margin-left: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #767272;
+    text-transform: capitalize;
+    padding: 30px 0;
+    line-height: 1.6;
+}
+.mobile_con ul{
+    margin: 25px 30px 32px;
+}
+.mobile_con ul li{
+    padding-bottom: 28px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #6d6c6c;
+    text-transform: capitalize;
+}
+.mobile_con ul li img{
+    margin-right: 28px;
+    margin-bottom: 5px;
+}
+.video_btn{
+    display: inline-block ;
+    margin-left: 30px;
+    margin-right: 38px;
+    padding: 20px 40px;
+    border: 2px solid #525252;
+    float: left;
+}
+.video_btn a {
+    font-size: 16px;
+    font-weight: 600;
+    color: #525252;
+    text-transform: uppercase;
+}
+.video_btn a i{
+    margin-right: 20px;
+}
+.app_link  {
+    float: left;
+   margin: 20px 0; 
+}
+.app_link a{
+    font-size: 16px;
+    font-weight: 600;
+    color: #525252;
+    text-transform: lowercase;
+}
+/*mobile_part end*/
+/*srvice_part start*/
+.srvice_part{
+    padding: 100px 0;
+    background-color: #44b67a;
+}
+.service_item{
+    width: 313px;
+    margin-right: 80px;
+    float: left;
+    text-align: center;
+    margin-bottom: 65px;
+}
+.service_item:nth-child(6),
+.service_item:nth-child(3){
+    margin-right: 0;
+}
+.service_item:nth-child(4),
+.service_item:nth-child(5),
+.service_item:nth-child(6){
+    margin-bottom: 0;
+}
+.service_item h4{
+    font-size: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #ffffff;
+    padding: 50px 0 30px;
+}
+.service_item p{
+    font-size: 16px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: #e1f7eb;
+    line-height: 1.6;
+}
+/*srvice_part end*/
+/*testimonial_part start*/
+.testimonial_part{
+    padding: 100px 0;
+    background-color: #faf9f9;
+    
+}
+.test_con{
+    text-align: center;
+    margin: 0 140px;
+}
+.test_con p{
+    font-size: 18px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: #767272;
+    line-height: 2;
+    
+}
+.test_con h5{
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #4b4848;
+    padding-top: 30px;
+    
+}
+.test_con h6{
+    font-size: 14px;
+    font-weight: 400;
+    text-transform: capitalize;
+    color: #6f6d6d;
+    padding-bottom: 30px;
+}
+.test_con a{
+    display: inline-block;
+    height: 27px;
+    width: 27px;
+    border-radius: 50%;
+    border: 4px solid #e0dede;
+    text-align: center;
+    margin: 0 15px;
+}
+.test_con a i{
+    line-height: 27px;
+    color: #e0dede;
+}
+/*testimonial_part end*/
